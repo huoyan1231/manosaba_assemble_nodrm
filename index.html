@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>manosaba 立绘合成器</title>
+    <link rel="stylesheet" href="css/all.css"/>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>manosaba 立绘合成器</h1>
+<a href="https://github.com/huoyan1231/manosaba_assemble" target="_blank" class="github-button">
+    <i class="fab fa-github"></i>
+    <span>在 GitHub 上查看</span>
+</a>
+<div class="main-content-wrapper">
+    <div id="description">这里是描述</div>
+    <div class="controls-bar">
+        <label>选择角色:
+            <select id="charSelect">
+                <option value="">--请选择角色--</option>
+            </select>
+        </label>
+        <a href="creatures_download.html" target="_blank" class="styled-button">
+            魔女化/月代雪立绘
+        </a>
+
+        <button id="exportBtn">导出当前组合为 PNG</button>
+    </div>
+    <div class="container">
+        <div>
+            <div id="controls"></div>
+            <hr>
+            <div>
+                <h3>视图控制</h3>
+                <label>显示缩放因子: <input type="number" id="coordScale" value="100" step="10"></label>
+            </div>
+        </div>
+        <div class="canvas-wrapper">
+            <canvas id="canvas" width="1200" height="1600" style="width:600px;height:800px;"></canvas>
+            <div class="canvas-hint">提示：滚轮缩放画布，按住空白拖动平移画布。</div>
+        </div>
+    </div>
+</div>
+<script>
+    // ---------------------------------------------------------------------
+    // 全局变量 / 状态
+    // ---------------------------------------------------------------------
+    const canvas = document.getElementById('canvas');
+    const ctx = canvas.getContext('2d', { alpha: true });
+
+    let cameraX = 0, cameraY = 0;
+    let scale = 1;
+    let isPanning = false, panStartX = 0, panStartY = 0;
+    const coordScale = document.getElementById('coordScale');
+
+    let rootNode = null;
+    let images = {};
+    let drawList = []; // 用于预览的绘制列表
+
+    // ---------------------------------------------------------------------
+    // 工具函数
+    // ---------------------------------------------------------------------
+
+    function getCssVariable(name) {
+        const style = window.getComputedStyle(document.body);
+        return style.getPropertyValue(name).trim();
+    }
+
+    function normalizeNodeTree(node) {
+        if (!node) return;
+        if (!Array.isArray(node.children)) node.children = [];
+
+        const pos = node.position || { x: 0, y: 0 };
+        node.position = { x: Number(pos.x) || 0, y: Number(pos.y) || 0 };
+
+        const scl = node.scale || { x: 1, y: 1 };
+        node.scale = { x: Number(scl.x) || 1, y: Number(scl.y) || 1 };
+
+        node.rotation = { z: Number(node.rotation?.z || 0) };
+
+        node.color = node.color || {};
+        node.color.a = node.color?.a ?? 1;
+
+        node.sortingOrder = Number(node.sortingOrder) || 0;
+
+        if (node.spriteData) {
+            node.spriteName = node.spriteData.spriteName;
+        } else {
+            node.spriteName = null;
+        }
+
+        node.children.forEach(child => normalizeNodeTree(child));
+    }
+    
+    // ---------------------------------------------------------------------
+    // 场景遍历与矩阵计算
+    // ---------------------------------------------------------------------
+
+    /**
+     * 递归遍历节点并计算世界矩阵，将结果添加到指定的绘制列表。
+     * @param {object} node - 当前节点
+     * @param {Array<number>} parentMatrix - 父节点的世界矩阵
+     * @param {Array<object>} targetDrawList - 要添加到的绘制列表
+     * @param {boolean} isRoot - 是否为根节点
+     */
+    function traverseNodes(node, parentMatrix, targetDrawList, isRoot = false) {
+        if (!node || node.visible === false) return;
+
+        const manualScale = parseFloat(coordScale?.value) || 100;
+
+        // 1. 计算局部变换矩阵 (L)
+        let m = [1, 0, 0, 1, 0, 0];
+
+        // 1a. 平移 (Translate)
+        let tx = 0, ty = 0;
+        if (!isRoot) {
+            tx = node.position.x * manualScale;
+            ty = -node.position.y * manualScale;
+        }
+
+        // 1b. 局部旋转 (Rotation)
+        const rotZ = (node.rotation?.z || 0) * Math.PI / 180;
+        const cosR = Math.cos(rotZ);
+        const sinR = Math.sin(rotZ);
+
+        // 1c. 局部缩放 (Scale)
+        const sx = node.scale?.x || 1;
+        const sy = node.scale?.y || 1;
+
+        // 局部矩阵计算 (先 Scale, 再 Rotate, 最后 Translate)
+        m = [
+            sx * cosR, sx * sinR,
+            sy * -sinR, sy * cosR,
+            tx, ty
+        ];
+
+        // 2. 计算世界矩阵 (W = P * L)
+        const [p11, p12, p21, p22, pdx, pdy] = parentMatrix;
+        const [l11, l12, l21, l22, ldx, ldy] = m;
+
+        const currentWorldMatrix = [
+            p11 * l11 + p21 * l12,
+            p12 * l11 + p22 * l12,
+            p11 * l21 + p21 * l22,
+            p12 * l21 + p22 * l22,
+            pdx + p11 * ldx + p21 * ldy,
+            pdy + p12 * ldx + p22 * ldy
+        ];
+
+        // 3. 将包含 Sprite 的节点加入绘制列表
+        if (node.spriteName && images[node.spriteName] && node.visible !== false) {
+            targetDrawList.push({
+                node: node,
+                matrix: currentWorldMatrix
+            });
+        }
+
+        // 4. 递归遍历子节点
+        if (Array.isArray(node.children)) {
+            node.children.forEach(child => traverseNodes(child, currentWorldMatrix, targetDrawList, false));
+        }
+    }
+    
+    // ---------------------------------------------------------------------
+    // 核心绘制函数 - 预览 (受相机控制)
+    // ---------------------------------------------------------------------
+    
+    function drawSprite(node, worldMatrix) {
+        ctx.save();
+
+        const manualScale = parseFloat(coordScale?.value) || 100;
+
+        ctx.transform(...worldMatrix);
+
+        const img = images[node.spriteName];
+        if (img && img.complete && img.naturalHeight !== 0) {
+            const ppu = node.spriteData.pixelsPerUnit || 100;
+            const pivotX = node.spriteData.pivot.x;
+            const pivotY = node.spriteData.pivot.y;
+
+            const unityW = img.width / ppu;
+            const unityH = img.height / ppu;
+
+            const finalW = unityW * manualScale;
+            const finalH = unityH * manualScale;
+
+            const dx = -pivotX * manualScale;
+            const dy = -pivotY * manualScale;
+
+            ctx.globalAlpha = node.color?.a ?? 1;
+            ctx.drawImage(img, dx, dy, finalW, finalH);
+        }
+
+        ctx.restore();
+    }
+
+    function drawScene() {
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        if (!rootNode) return;
+
+        drawList = [];
+        // 1. 收集所有 Sprite 及其世界矩阵，存入全局 drawList
+        traverseNodes(rootNode, [1, 0, 0, 1, 0, 0], drawList, true);
+
+        // 2. 排序列表
+        drawList.sort((a, b) => a.node.sortingOrder - b.node.sortingOrder);
+
+        // 3. 应用相机变换并绘制
+        ctx.save();
+
+        ctx.translate(canvas.width / 2 + cameraX, canvas.height / 2 + cameraY);
+        ctx.scale(scale, scale);
+
+        // 4. 依次绘制排序后的 Sprite
+        drawList.forEach(item => drawSprite(item.node, item.matrix));
+
+        ctx.restore();
+    }
+
+
+    // ---------------------------------------------------------------------
+    // 核心绘制函数 - 导出 (固定尺寸和居中)
+    // ---------------------------------------------------------------------
+
+    function drawSpriteToTarget(node, worldMatrix, targetCtx) {
+        targetCtx.save();
+
+        const manualScale = parseFloat(coordScale?.value) || 100;
+
+        targetCtx.transform(...worldMatrix);
+
+        const img = images[node.spriteName];
+        if (img && img.complete && img.naturalHeight !== 0) {
+            const ppu = node.spriteData.pixelsPerUnit || 100;
+            const pivotX = node.spriteData.pivot.x;
+            const pivotY = node.spriteData.pivot.y;
+
+            const unityW = img.width / ppu;
+            const unityH = img.height / ppu;
+
+            const finalW = unityW * manualScale;
+            const finalH = unityH * manualScale;
+
+            const dx = -pivotX * manualScale;
+            const dy = -pivotY * manualScale;
+
+            targetCtx.globalAlpha = node.color?.a ?? 1;
+            targetCtx.drawImage(img, dx, dy, finalW, finalH);
+        }
+
+        targetCtx.restore();
+    }
+    
+    function drawSceneToTarget(targetCanvas, targetCtx) {
+        targetCtx.setTransform(1, 0, 0, 1, 0, 0);
+        targetCtx.clearRect(0, 0, targetCanvas.width, targetCanvas.height);
+
+        if (!rootNode) return;
+
+        let exportDrawList = [];
+        // 1. 独立收集所有 Sprite 及其世界矩阵
+        traverseNodes(rootNode, [1, 0, 0, 1, 0, 0], exportDrawList, true);
+
+        // 2. 排序列表
+        exportDrawList.sort((a, b) => a.node.sortingOrder - b.node.sortingOrder);
+
+        // 3. 应用导出变换并绘制
+        targetCtx.save();
+
+        // 固定的居中变换
+        targetCtx.translate(targetCanvas.width / 2, targetCanvas.height / 2);
+
+        // 4. 依次绘制排序后的 Sprite
+        exportDrawList.forEach(item => drawSpriteToTarget(item.node, item.matrix, targetCtx));
+
+        targetCtx.restore();
+    }
+
+
+    // ---------------------------------------------------------------------
+    // 事件处理
+    // ---------------------------------------------------------------------
+
+    // 加载角色列表
+    async function loadCharList() {
+        try {
+            const resp = await fetch('Char/charlist.json');
+            if (!resp.ok) throw new Error(`Status: ${resp.status}`);
+            const charList = await resp.json();
+            const select = document.getElementById('charSelect');
+            charList.forEach(name => {
+                const option = document.createElement('option');
+                option.value = name;
+                option.textContent = name;
+                select.appendChild(option);
+            });
+        } catch (e) {
+            const select = document.getElementById('charSelect');
+            const option = document.createElement('option');
+            option.value = "Ema";
+            option.textContent = "Ema (Default)";
+            select.appendChild(option);
+            console.error("加载角色列表失败，已回退到默认Ema:", e);
+        }
+    }
+    loadCharList();
+
+    // 递归收集所有 Sprite 的 Promise
+    function collectSpritePromises(node, folder, promises) {
+        if (!node) return;
+
+        if (node.spriteData && node.spriteData.spriteName) {
+            const spriteName = node.spriteData.spriteName;
+            if (!images[spriteName]) {
+                const img = new Image();
+                img.crossOrigin = 'anonymous';
+                const imgPath = folder + spriteName + '.png';
+                img.src = imgPath;
+
+                const loadPromise = new Promise(resolve => {
+                    img.onload = resolve;
+                    img.onerror = () => {
+                        console.error(`Failed to load sprite: ${img.src}.`);
+                        resolve();
+                    };
+                });
+                promises.push(loadPromise);
+                images[spriteName] = img;
+            }
+        }
+
+        if (Array.isArray(node.children)) {
+            node.children.forEach(child => collectSpritePromises(child, folder, promises));
+        }
+    }
+    
+    // 构建控件
+    function buildControls(node) {
+        if (!node) return;
+        if (node.spriteName) {
+            const controlsDiv = document.getElementById('controls');
+            const label = document.createElement('label');
+            label.className = 'layer-toggle';
+
+            const checkbox = document.createElement('input');
+            checkbox.type = 'checkbox';
+            checkbox.checked = (typeof node.visible === 'undefined') ? true : !!node.visible;
+            checkbox.onchange = () => { node.visible = checkbox.checked; drawScene(); };
+            label.appendChild(checkbox);
+            label.appendChild(document.createTextNode(node.name));
+
+            const preview = document.createElement('img');
+            preview.className = 'preview';
+            if (images[node.spriteName]) preview.src = images[node.spriteName].src;
+            label.appendChild(preview);
+
+            controlsDiv.appendChild(label);
+        }
+        if (Array.isArray(node.children)) node.children.forEach(child => buildControls(child));
+    }
+
+    // 选择角色
+    document.getElementById('charSelect').addEventListener('change', async function() {
+        const charName = this.value;
+        if (!charName) return;
+
+        images = {};
+        document.getElementById('controls').innerHTML = '';
+        rootNode = null;
+
+        try {
+            const jsonResp = await fetch(`Char/${charName}/${charName}.json`);
+            if (!jsonResp.ok) throw new Error(`Status: ${jsonResp.status}`);
+            rootNode = await jsonResp.json();
+
+            normalizeNodeTree(rootNode);
+
+            const spriteFolder = `Char/${charName}/Sprites/`;
+
+            // 收集并并行等待所有图片加载完成
+            const imagePromises = [];
+            collectSpritePromises(rootNode, spriteFolder, imagePromises);
+            await Promise.all(imagePromises);
+
+            buildControls(rootNode);
+            drawScene();
+        } catch (e) {
+            alert(`加载角色 ${charName} 失败，请检查文件路径和 JSON 格式是否正确: ` + e.message);
+        }
+    });
+
+    // 导出 PNG
+    document.getElementById('exportBtn').addEventListener('click', () => {
+        // 1. 创建临时的 Canvas
+        const exportCanvas = document.createElement('canvas');
+
+        // 2. 设置为固定的导出尺寸 (使用 HTML 中定义的原始尺寸)
+        const EXPORT_WIDTH = 1400;
+        const EXPORT_HEIGHT = 2500;
+
+        exportCanvas.width = EXPORT_WIDTH;
+        exportCanvas.height = EXPORT_HEIGHT;
+
+        const exportCtx = exportCanvas.getContext('2d', { alpha: true });
+
+        // 3. 渲染场景到临时 Canvas
+        drawSceneToTarget(exportCanvas, exportCtx);
+
+        // 4. 导出
+        const dataURL = exportCanvas.toDataURL('image/png');
+        const link = document.createElement('a');
+        link.download = 'composite.png';
+        link.href = dataURL;
+        link.click();
+    });
+
+    // 视图控制事件
+    coordScale.addEventListener('input', drawScene);
+
+    // 鼠标拖动平移画布
+    canvas.addEventListener('mousedown', e => {
+        isPanning = true;
+        panStartX = e.clientX;
+        panStartY = e.clientY;
+        canvas.style.cursor = 'grabbing';
+    });
+    canvas.addEventListener('mousemove', e => {
+        if (isPanning) {
+            cameraX += e.clientX - panStartX;
+            cameraY += e.clientY - panStartY;
+            panStartX = e.clientX;
+            panStartY = e.clientY;
+            drawScene();
+        }
+    });
+    canvas.addEventListener('mouseup', () => { isPanning = false; canvas.style.cursor = 'grab'; });
+    canvas.addEventListener('mouseleave', () => { isPanning = false; canvas.style.cursor = 'grab'; });
+
+    // 鼠标滚轮缩放
+    canvas.addEventListener('wheel', e => {
+        e.preventDefault();
+        const delta = e.deltaY < 0 ? 1.1 : 0.9;
+        scale *= delta;
+
+        const rect = canvas.getBoundingClientRect();
+        const mx = e.clientX - rect.left - canvas.width / 2 - cameraX;
+        const my = e.clientY - rect.top - canvas.height / 2 - cameraY;
+        cameraX -= mx * (delta - 1);
+        cameraY -= my * (delta - 1);
+
+        drawScene();
+    }, { passive: false });
+
+    // 颜色模式变化时重绘
+    window.matchMedia('(prefers-color-scheme: dark)').addListener(drawScene);
+    
+    // 初始渲染
+    drawScene();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,3842 @@
+{
+    "name": "Nanoka",
+    "position": {
+        "x": 0.0,
+        "y": 15.0,
+        "z": 0.0
+    },
+    "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+    },
+    "visible": true,
+    "color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+    },
+    "sortingOrder": 0,
+    "sortingLayer": "Default",
+    "spriteData": {
+        "spriteName": "",
+        "rect": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 0.0,
+            "h": 0.0
+        },
+        "pivot": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "pixelsPerUnit": 0.0
+    },
+    "children": [
+        {
+            "name": "Angle01",
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.75,
+                "y": 0.75,
+                "z": 1.0
+            },
+            "visible": true,
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "sortingOrder": 0,
+            "sortingLayer": "Default",
+            "spriteData": {
+                "spriteName": "",
+                "rect": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "w": 0.0,
+                    "h": 0.0
+                },
+                "pivot": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "pixelsPerUnit": 0.0
+            },
+            "children": [
+                {
+                    "name": "ClippingMask_Angle01_01",
+                    "position": {
+                        "x": -1.1549999713897706,
+                        "y": 7.635000228881836,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 0.1921568661928177
+                    },
+                    "sortingOrder": 85,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "ClippingMask_Angle01_01",
+                        "rect": {
+                            "x": 1960.0,
+                            "y": 4213.0,
+                            "w": 631.0,
+                            "h": 1527.0
+                        },
+                        "pivot": {
+                            "x": 3.1549999713897707,
+                            "y": 7.635000228881836,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 100.0
+                    },
+                    "children": []
+                },
+                {
+                    "name": "ClippingMask_Angle01_02",
+                    "position": {
+                        "x": -0.949999988079071,
+                        "y": 6.114999771118164,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 0.03921568766236305
+                    },
+                    "sortingOrder": 84,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "ClippingMask_Angle01_02",
+                        "rect": {
+                            "x": 2952.0,
+                            "y": 4.0,
+                            "w": 1052.0,
+                            "h": 1655.0
+                        },
+                        "pivot": {
+                            "x": 5.260000228881836,
+                            "y": 8.274999618530274,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 100.0
+                    },
+                    "children": []
+                },
+                {
+                    "name": "ClippingMask_Angle01_03",
+                    "position": {
+                        "x": -0.44999998807907107,
+                        "y": 11.760000228881836,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    },
+                    "sortingOrder": 83,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "ClippingMask_Angle01_03",
+                        "rect": {
+                            "x": 4.0,
+                            "y": 7969.0,
+                            "w": 760.0,
+                            "h": 142.0
+                        },
+                        "pivot": {
+                            "x": 3.799999952316284,
+                            "y": 0.7099999785423279,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 100.0
+                    },
+                    "children": []
+                },
+                {
+                    "name": "ArmL",
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    },
+                    "sortingOrder": 0,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "",
+                        "rect": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 0.0,
+                            "h": 0.0
+                        },
+                        "pivot": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 0.0
+                    },
+                    "children": [
+                        {
+                            "name": "ArmL01",
+                            "position": {
+                                "x": 3.1600000858306886,
+                                "y": 3.4100000858306886,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": true,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 81,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL01",
+                                "rect": {
+                                    "x": 1960.0,
+                                    "y": 5748.0,
+                                    "w": 470.0,
+                                    "h": 1068.0
+                                },
+                                "pivot": {
+                                    "x": 2.3499999046325685,
+                                    "y": 5.340000152587891,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL02",
+                            "position": {
+                                "x": 0.14000000059604646,
+                                "y": 5.605000019073486,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 80,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL02",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 1667.0,
+                                    "w": 656.0,
+                                    "h": 629.0
+                                },
+                                "pivot": {
+                                    "x": 3.2799999713897707,
+                                    "y": 3.1449999809265138,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL03",
+                            "position": {
+                                "x": 1.2300000190734864,
+                                "y": 6.289999961853027,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 79,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL03",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 5799.0,
+                                    "w": 438.0,
+                                    "h": 492.0
+                                },
+                                "pivot": {
+                                    "x": 2.190000057220459,
+                                    "y": 2.4600000381469728,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL04",
+                            "position": {
+                                "x": 1.0499999523162842,
+                                "y": 6.550000190734863,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 78,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL04",
+                                "rect": {
+                                    "x": 3616.0,
+                                    "y": 1667.0,
+                                    "w": 342.0,
+                                    "h": 442.0
+                                },
+                                "pivot": {
+                                    "x": 1.7100000381469727,
+                                    "y": 2.2100000381469728,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL05",
+                            "position": {
+                                "x": -0.6349999904632568,
+                                "y": 5.625,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 77,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL05",
+                                "rect": {
+                                    "x": 1960.0,
+                                    "y": 7529.0,
+                                    "w": 733.0,
+                                    "h": 631.0
+                                },
+                                "pivot": {
+                                    "x": 3.6649999618530275,
+                                    "y": 3.1549999713897707,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL06",
+                            "position": {
+                                "x": 1.0549999475479127,
+                                "y": 6.804999828338623,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 76,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL06",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 6636.0,
+                                    "w": 373.0,
+                                    "h": 475.0
+                                },
+                                "pivot": {
+                                    "x": 1.8650000095367432,
+                                    "y": 2.375,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL07",
+                            "position": {
+                                "x": 1.0199999809265137,
+                                "y": 7.994999885559082,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 75,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL07",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 7455.0,
+                                    "w": 384.0,
+                                    "h": 417.0
+                                },
+                                "pivot": {
+                                    "x": 1.9199999570846558,
+                                    "y": 2.0850000381469728,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL08",
+                            "position": {
+                                "x": 2.240000009536743,
+                                "y": 3.299999952316284,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 74,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL08",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 2304.0,
+                                    "w": 280.0,
+                                    "h": 1098.0
+                                },
+                                "pivot": {
+                                    "x": 1.399999976158142,
+                                    "y": 5.489999771118164,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL09",
+                            "position": {
+                                "x": 0.6700000166893005,
+                                "y": 6.289999961853027,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 73,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL09",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 4589.0,
+                                    "w": 550.0,
+                                    "h": 492.0
+                                },
+                                "pivot": {
+                                    "x": 2.75,
+                                    "y": 2.4600000381469728,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL10",
+                            "position": {
+                                "x": 3.6649999618530275,
+                                "y": 6.559999942779541,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 72,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL10",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 4073.0,
+                                    "w": 571.0,
+                                    "h": 508.0
+                                },
+                                "pivot": {
+                                    "x": 2.8550000190734865,
+                                    "y": 2.5399999618530275,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmL11",
+                            "position": {
+                                "x": 1.8450000286102296,
+                                "y": 8.880000114440918,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 71,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmL11",
+                                "rect": {
+                                    "x": 3240.0,
+                                    "y": 2304.0,
+                                    "w": 315.0,
+                                    "h": 684.0
+                                },
+                                "pivot": {
+                                    "x": 1.5750000476837159,
+                                    "y": 3.4200000762939455,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "ArmR",
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    },
+                    "sortingOrder": 0,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "",
+                        "rect": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 0.0,
+                            "h": 0.0
+                        },
+                        "pivot": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 0.0
+                    },
+                    "children": [
+                        {
+                            "name": "ArmR01",
+                            "position": {
+                                "x": -3.9700000286102297,
+                                "y": 4.059999942779541,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": true,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 69,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmR01",
+                                "rect": {
+                                    "x": 2438.0,
+                                    "y": 5748.0,
+                                    "w": 322.0,
+                                    "h": 964.0
+                                },
+                                "pivot": {
+                                    "x": 1.6100000143051148,
+                                    "y": 4.820000171661377,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmR02",
+                            "position": {
+                                "x": -4.034999847412109,
+                                "y": 3.065000057220459,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 68,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmR02",
+                                "rect": {
+                                    "x": 2599.0,
+                                    "y": 4213.0,
+                                    "w": 337.0,
+                                    "h": 1151.0
+                                },
+                                "pivot": {
+                                    "x": 1.684999942779541,
+                                    "y": 5.755000114440918,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmR03",
+                            "position": {
+                                "x": -2.0850000381469728,
+                                "y": 6.764999866485596,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 67,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmR03",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 3410.0,
+                                    "w": 465.0,
+                                    "h": 655.0
+                                },
+                                "pivot": {
+                                    "x": 2.325000047683716,
+                                    "y": 3.2750000953674318,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmR04",
+                            "position": {
+                                "x": -2.5199999809265138,
+                                "y": 3.140000104904175,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 66,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmR04",
+                                "rect": {
+                                    "x": 1324.0,
+                                    "y": 5620.0,
+                                    "w": 412.0,
+                                    "h": 1120.0
+                                },
+                                "pivot": {
+                                    "x": 2.059999942779541,
+                                    "y": 5.599999904632568,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmR05",
+                            "position": {
+                                "x": -2.7950000762939455,
+                                "y": 8.380000114440918,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 65,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmR05",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 5089.0,
+                                    "w": 377.0,
+                                    "h": 702.0
+                                },
+                                "pivot": {
+                                    "x": 1.8849999904632569,
+                                    "y": 3.509999990463257,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "ArmR06",
+                            "position": {
+                                "x": -3.815000057220459,
+                                "y": 3.2249999046325685,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 64,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "ArmR06",
+                                "rect": {
+                                    "x": 1646.0,
+                                    "y": 1868.0,
+                                    "w": 293.0,
+                                    "h": 1117.0
+                                },
+                                "pivot": {
+                                    "x": 1.465000033378601,
+                                    "y": 5.585000038146973,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Arms",
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    },
+                    "sortingOrder": 0,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "",
+                        "rect": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 0.0,
+                            "h": 0.0
+                        },
+                        "pivot": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 0.0
+                    },
+                    "children": [
+                        {
+                            "name": "Arms01",
+                            "position": {
+                                "x": 0.03500000014901161,
+                                "y": 2.299999952316284,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 62,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "Arms01",
+                                "rect": {
+                                    "x": 4.0,
+                                    "y": 3896.0,
+                                    "w": 1857.0,
+                                    "h": 1716.0
+                                },
+                                "pivot": {
+                                    "x": 9.28499984741211,
+                                    "y": 8.579999923706055,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "Arms02",
+                            "position": {
+                                "x": 0.0,
+                                "y": 3.0199999809265138,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 61,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "Arms02",
+                                "rect": {
+                                    "x": 4.0,
+                                    "y": 4.0,
+                                    "w": 1948.0,
+                                    "h": 1856.0
+                                },
+                                "pivot": {
+                                    "x": 9.739999771118164,
+                                    "y": 9.279999732971192,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "Arms03",
+                            "position": {
+                                "x": -0.20000000298023225,
+                                "y": 5.929999828338623,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 60,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "Arms03",
+                                "rect": {
+                                    "x": 4.0,
+                                    "y": 1868.0,
+                                    "w": 1634.0,
+                                    "h": 2020.0
+                                },
+                                "pivot": {
+                                    "x": 8.170000076293946,
+                                    "y": 10.100000381469727,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "Arms04",
+                            "position": {
+                                "x": -1.3949999809265137,
+                                "y": 5.179999828338623,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 59,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "Arms04",
+                                "rect": {
+                                    "x": 1960.0,
+                                    "y": 2877.0,
+                                    "w": 763.0,
+                                    "h": 1328.0
+                                },
+                                "pivot": {
+                                    "x": 3.815000057220459,
+                                    "y": 6.639999866485596,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Head",
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    },
+                    "sortingOrder": 0,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "",
+                        "rect": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 0.0,
+                            "h": 0.0
+                        },
+                        "pivot": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 0.0
+                    },
+                    "children": [
+                        {
+                            "name": "Head01",
+                            "position": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": true,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 0,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "",
+                                "rect": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "w": 0.0,
+                                    "h": 0.0
+                                },
+                                "pivot": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 0.0
+                            },
+                            "children": [
+                                {
+                                    "name": "FacialLineDrawing01",
+                                    "position": {
+                                        "x": -0.8299999833106995,
+                                        "y": 11.774999618530274,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 1.0
+                                    },
+                                    "sortingOrder": 56,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "FacialLineDrawing01",
+                                        "rect": {
+                                            "x": 3253.0,
+                                            "y": 7880.0,
+                                            "w": 286.0,
+                                            "h": 259.0
+                                        },
+                                        "pivot": {
+                                            "x": 1.4299999475479127,
+                                            "y": 1.2949999570846558,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 100.0
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "ClippingMask_Facial01_01",
+                                    "position": {
+                                        "x": -0.7950000166893005,
+                                        "y": 11.654999732971192,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 1.0
+                                    },
+                                    "sortingOrder": 55,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "ClippingMask_Facial01_01",
+                                        "rect": {
+                                            "x": 2952.0,
+                                            "y": 7880.0,
+                                            "w": 293.0,
+                                            "h": 277.0
+                                        },
+                                        "pivot": {
+                                            "x": 1.465000033378601,
+                                            "y": 1.3849999904632569,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 100.0
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "ClippingMask_Facial01_02",
+                                    "position": {
+                                        "x": -0.7749999761581421,
+                                        "y": 11.335000038146973,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 0.5686274766921997
+                                    },
+                                    "sortingOrder": 54,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "ClippingMask_Facial01_02",
+                                        "rect": {
+                                            "x": 772.0,
+                                            "y": 7969.0,
+                                            "w": 367.0,
+                                            "h": 207.0
+                                        },
+                                        "pivot": {
+                                            "x": 1.8350000381469727,
+                                            "y": 1.034999966621399,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 100.0
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "name": "Pale01",
+                                    "position": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 1.0
+                                    },
+                                    "sortingOrder": 0,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "",
+                                        "rect": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "w": 0.0,
+                                            "h": 0.0
+                                        },
+                                        "pivot": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 0.0
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "Pale01_01",
+                                            "position": {
+                                                "x": -0.8149999976158142,
+                                                "y": 11.414999961853028,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 0.5803921818733215
+                                            },
+                                            "sortingOrder": 52,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Pale01_01",
+                                                "rect": {
+                                                    "x": 2599.0,
+                                                    "y": 5372.0,
+                                                    "w": 293.0,
+                                                    "h": 335.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.465000033378601,
+                                                    "y": 1.6749999523162842,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Pale01_02",
+                                            "position": {
+                                                "x": -0.7699999809265137,
+                                                "y": 11.470000267028809,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 51,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Pale01_02",
+                                                "rect": {
+                                                    "x": 3240.0,
+                                                    "y": 2996.0,
+                                                    "w": 302.0,
+                                                    "h": 324.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.5099999904632569,
+                                                    "y": 1.6200000047683716,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "Sweat01",
+                                    "position": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 1.0
+                                    },
+                                    "sortingOrder": 0,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "",
+                                        "rect": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "w": 0.0,
+                                            "h": 0.0
+                                        },
+                                        "pivot": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 0.0
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "Sweat01_01",
+                                            "position": {
+                                                "x": -0.800000011920929,
+                                                "y": 10.289999961853028,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 49,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Sweat01_01",
+                                                "rect": {
+                                                    "x": 1666.0,
+                                                    "y": 8111.0,
+                                                    "w": 188.0,
+                                                    "h": 30.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.9399999976158142,
+                                                    "y": 0.15000000596046449,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "Eyes01",
+                                    "position": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 1.0
+                                    },
+                                    "sortingOrder": 0,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "",
+                                        "rect": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "w": 0.0,
+                                            "h": 0.0
+                                        },
+                                        "pivot": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 0.0
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "Eyes01_Normal_Open01",
+                                            "position": {
+                                                "x": -0.7749999761581421,
+                                                "y": 11.369999885559082,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": true,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 47,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Normal_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3135.0,
+                                                    "w": 361.0,
+                                                    "h": 116.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.8049999475479127,
+                                                    "y": 0.5799999833106995,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Normal_Open02",
+                                            "position": {
+                                                "x": -0.7749999761581421,
+                                                "y": 11.335000038146973,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 46,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Normal_Open02",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3633.0,
+                                                    "w": 361.0,
+                                                    "h": 109.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.8049999475479127,
+                                                    "y": 0.5450000166893005,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Normal_Open03",
+                                            "position": {
+                                                "x": -0.7749999761581421,
+                                                "y": 11.345000267028809,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 45,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Normal_Open03",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3383.0,
+                                                    "w": 361.0,
+                                                    "h": 111.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.8049999475479127,
+                                                    "y": 0.5550000071525574,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Normal_Open04",
+                                            "position": {
+                                                "x": -0.7749999761581421,
+                                                "y": 11.319999694824219,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 44,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Normal_Open04",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3994.0,
+                                                    "w": 361.0,
+                                                    "h": 106.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.8049999475479127,
+                                                    "y": 0.5299999713897705,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Normal_Open05",
+                                            "position": {
+                                                "x": -0.7749999761581421,
+                                                "y": 11.430000305175782,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 43,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Normal_Open05",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 2723.0,
+                                                    "w": 361.0,
+                                                    "h": 128.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.8049999475479127,
+                                                    "y": 0.6399999856948853,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Normal_Closed01",
+                                            "position": {
+                                                "x": -0.7900000214576721,
+                                                "y": 11.4350004196167,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 42,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Normal_Closed01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3000.0,
+                                                    "w": 336.0,
+                                                    "h": 127.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.6799999475479127,
+                                                    "y": 0.6349999904632568,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Normal_Closed02",
+                                            "position": {
+                                                "x": -0.8149999976158142,
+                                                "y": 11.414999961853028,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 41,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Normal_Closed02",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3502.0,
+                                                    "w": 325.0,
+                                                    "h": 123.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.625,
+                                                    "y": 0.6150000095367432,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Angry_Open01",
+                                            "position": {
+                                                "x": -0.7900000214576721,
+                                                "y": 11.364999771118164,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 40,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Angry_Open01",
+                                                "rect": {
+                                                    "x": 2438.0,
+                                                    "y": 6720.0,
+                                                    "w": 346.0,
+                                                    "h": 95.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7300000190734864,
+                                                    "y": 0.4749999940395355,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Angry_Closed01",
+                                            "position": {
+                                                "x": -0.8299999833106995,
+                                                "y": 11.270000457763672,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 39,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Angry_Closed01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 4210.0,
+                                                    "w": 328.0,
+                                                    "h": 94.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.6399999856948853,
+                                                    "y": 0.4699999988079071,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Pensive_Open01",
+                                            "position": {
+                                                "x": -0.7950000166893005,
+                                                "y": 11.329999923706055,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 38,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Pensive_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 4108.0,
+                                                    "w": 339.0,
+                                                    "h": 94.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.6950000524520875,
+                                                    "y": 0.4699999988079071,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Cry_Open01",
+                                            "position": {
+                                                "x": -0.7950000166893005,
+                                                "y": 10.875,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 37,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Cry_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 2117.0,
+                                                    "w": 347.0,
+                                                    "h": 153.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7350000143051148,
+                                                    "y": 0.7649999856948853,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Surprised_Open01",
+                                            "position": {
+                                                "x": -0.75,
+                                                "y": 11.505000114440918,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 36,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Surprised_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 2278.0,
+                                                    "w": 352.0,
+                                                    "h": 139.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7599999904632569,
+                                                    "y": 0.6949999928474426,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Flushed_Open01",
+                                            "position": {
+                                                "x": -0.7400000095367432,
+                                                "y": 11.255000114440918,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 35,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Flushed_Open01",
+                                                "rect": {
+                                                    "x": 1324.0,
+                                                    "y": 8111.0,
+                                                    "w": 334.0,
+                                                    "h": 77.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.6699999570846558,
+                                                    "y": 0.38499999046325686,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Fearful_Open01",
+                                            "position": {
+                                                "x": -0.7149999737739563,
+                                                "y": 11.604999542236329,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 34,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Fearful_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 2425.0,
+                                                    "w": 341.0,
+                                                    "h": 143.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7050000429153443,
+                                                    "y": 0.7149999737739563,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Fearful_Open02",
+                                            "position": {
+                                                "x": -0.7149999737739563,
+                                                "y": 11.460000038146973,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 33,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Fearful_Open02",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3872.0,
+                                                    "w": 341.0,
+                                                    "h": 114.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7050000429153443,
+                                                    "y": 0.5699999928474426,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Neutral_Open01",
+                                            "position": {
+                                                "x": -0.7400000095367432,
+                                                "y": 11.295000076293946,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 32,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Neutral_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 4415.0,
+                                                    "w": 334.0,
+                                                    "h": 87.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.6699999570846558,
+                                                    "y": 0.4350000023841858,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Uncomfortable_Open01",
+                                            "position": {
+                                                "x": -0.7900000214576721,
+                                                "y": 11.135000228881836,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 31,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Uncomfortable_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 2859.0,
+                                                    "w": 344.0,
+                                                    "h": 133.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7200000286102296,
+                                                    "y": 0.6650000214576721,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Confused_Open01",
+                                            "position": {
+                                                "x": -0.75,
+                                                "y": 11.505000114440918,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 30,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Confused_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 2576.0,
+                                                    "w": 342.0,
+                                                    "h": 139.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7100000381469727,
+                                                    "y": 0.6949999928474426,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Rage_Open01",
+                                            "position": {
+                                                "x": -0.800000011920929,
+                                                "y": 11.369999885559082,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 29,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Rage_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3259.0,
+                                                    "w": 356.0,
+                                                    "h": 116.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7799999713897706,
+                                                    "y": 0.5799999833106995,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Eyes01_Tearful_Open01",
+                                            "position": {
+                                                "x": -0.75,
+                                                "y": 11.380000114440918,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 28,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Eyes01_Tearful_Open01",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 3750.0,
+                                                    "w": 342.0,
+                                                    "h": 114.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.7100000381469727,
+                                                    "y": 0.5699999928474426,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "Mouth01",
+                                    "position": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 1.0
+                                    },
+                                    "sortingOrder": 0,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "",
+                                        "rect": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "w": 0.0,
+                                            "h": 0.0
+                                        },
+                                        "pivot": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 0.0
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "Mouth01_Normal_Open01",
+                                            "position": {
+                                                "x": -0.800000011920929,
+                                                "y": 10.079999923706055,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": true,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 26,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Normal_Open01",
+                                                "rect": {
+                                                    "x": 3985.0,
+                                                    "y": 4070.0,
+                                                    "w": 58.0,
+                                                    "h": 22.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.28999999165534975,
+                                                    "y": 0.10999999940395355,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Normal_Open02",
+                                            "position": {
+                                                "x": -0.7699999809265137,
+                                                "y": 10.0649995803833,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 25,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Normal_Open02",
+                                                "rect": {
+                                                    "x": 1862.0,
+                                                    "y": 8111.0,
+                                                    "w": 48.0,
+                                                    "h": 51.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.23999999463558198,
+                                                    "y": 0.2549999952316284,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Normal_Closed01",
+                                            "position": {
+                                                "x": -0.8100000023841858,
+                                                "y": 10.015000343322754,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 24,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Normal_Closed01",
+                                                "rect": {
+                                                    "x": 4058.0,
+                                                    "y": 3994.0,
+                                                    "w": 12.0,
+                                                    "h": 5.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.05999999865889549,
+                                                    "y": 0.02500000037252903,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Smile_Open01",
+                                            "position": {
+                                                "x": -0.7900000214576721,
+                                                "y": 10.074999809265137,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 23,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Smile_Open01",
+                                                "rect": {
+                                                    "x": 4045.0,
+                                                    "y": 3633.0,
+                                                    "w": 42.0,
+                                                    "h": 15.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.20999999344348908,
+                                                    "y": 0.07500000298023224,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Smile_Closed01",
+                                            "position": {
+                                                "x": -0.7850000262260437,
+                                                "y": 10.0649995803833,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 22,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Smile_Closed01",
+                                                "rect": {
+                                                    "x": 3985.0,
+                                                    "y": 3994.0,
+                                                    "w": 65.0,
+                                                    "h": 35.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.32499998807907107,
+                                                    "y": 0.17499999701976777,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Angry_Open01",
+                                            "position": {
+                                                "x": -0.7799999713897705,
+                                                "y": 10.074999809265137,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 21,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Angry_Open01",
+                                                "rect": {
+                                                    "x": 3985.0,
+                                                    "y": 3665.0,
+                                                    "w": 50.0,
+                                                    "h": 23.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.25,
+                                                    "y": 0.11500000208616257,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Angry_Closed01",
+                                            "position": {
+                                                "x": -0.7799999713897705,
+                                                "y": 9.954999923706055,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 20,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Angry_Closed01",
+                                                "rect": {
+                                                    "x": 3985.0,
+                                                    "y": 4037.0,
+                                                    "w": 52.0,
+                                                    "h": 25.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.25999999046325686,
+                                                    "y": 0.125,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Angry_Closed02",
+                                            "position": {
+                                                "x": -0.7799999713897705,
+                                                "y": 9.979999542236329,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 19,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Angry_Closed02",
+                                                "rect": {
+                                                    "x": 3985.0,
+                                                    "y": 3633.0,
+                                                    "w": 52.0,
+                                                    "h": 24.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.25999999046325686,
+                                                    "y": 0.11999999731779099,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Pensive_Closed01",
+                                            "position": {
+                                                "x": -0.7900000214576721,
+                                                "y": 10.135000228881836,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 18,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Pensive_Closed01",
+                                                "rect": {
+                                                    "x": 4043.0,
+                                                    "y": 3679.0,
+                                                    "w": 30.0,
+                                                    "h": 5.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.15000000596046449,
+                                                    "y": 0.02500000037252903,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Cry_Closed01",
+                                            "position": {
+                                                "x": -0.7699999809265137,
+                                                "y": 10.100000381469727,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 17,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Cry_Closed01",
+                                                "rect": {
+                                                    "x": 1862.0,
+                                                    "y": 8170.0,
+                                                    "w": 50.0,
+                                                    "h": 10.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.25,
+                                                    "y": 0.05000000074505806,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Surprised_Open01",
+                                            "position": {
+                                                "x": -0.7850000262260437,
+                                                "y": 10.039999961853028,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 16,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Surprised_Open01",
+                                                "rect": {
+                                                    "x": 1920.0,
+                                                    "y": 8170.0,
+                                                    "w": 23.0,
+                                                    "h": 12.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.11500000208616257,
+                                                    "y": 0.05999999865889549,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Flushed_Closed01",
+                                            "position": {
+                                                "x": -0.7450000047683716,
+                                                "y": 10.029999732971192,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 15,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Flushed_Closed01",
+                                                "rect": {
+                                                    "x": 4043.0,
+                                                    "y": 3665.0,
+                                                    "w": 31.0,
+                                                    "h": 6.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.1550000011920929,
+                                                    "y": 0.029999999329447748,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Mouth01_Fearful_Open01",
+                                            "position": {
+                                                "x": -0.800000011920929,
+                                                "y": 10.100000381469727,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 14,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Mouth01_Fearful_Open01",
+                                                "rect": {
+                                                    "x": 4045.0,
+                                                    "y": 4037.0,
+                                                    "w": 36.0,
+                                                    "h": 14.0
+                                                },
+                                                "pivot": {
+                                                    "x": 0.18000000715255738,
+                                                    "y": 0.07000000029802323,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "Cheeks01",
+                                    "position": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 1.0
+                                    },
+                                    "sortingOrder": 0,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "",
+                                        "rect": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "w": 0.0,
+                                            "h": 0.0
+                                        },
+                                        "pivot": {
+                                            "x": 0.0,
+                                            "y": 0.0,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 0.0
+                                    },
+                                    "children": [
+                                        {
+                                            "name": "Cheeks01_Normal",
+                                            "position": {
+                                                "x": -0.75,
+                                                "y": 10.725000381469727,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": true,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 1.0
+                                            },
+                                            "sortingOrder": 12,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Cheeks01_Normal",
+                                                "rect": {
+                                                    "x": 3616.0,
+                                                    "y": 4312.0,
+                                                    "w": 322.0,
+                                                    "h": 95.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.6100000143051148,
+                                                    "y": 0.4749999940395355,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "name": "Cheeks01_Flushed",
+                                            "position": {
+                                                "x": -0.8149999976158142,
+                                                "y": 10.805000305175782,
+                                                "z": 0.0
+                                            },
+                                            "rotation": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            },
+                                            "scale": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            },
+                                            "visible": false,
+                                            "color": {
+                                                "r": 1.0,
+                                                "g": 1.0,
+                                                "b": 1.0,
+                                                "a": 0.5803921818733215
+                                            },
+                                            "sortingOrder": 11,
+                                            "sortingLayer": "Default",
+                                            "spriteData": {
+                                                "spriteName": "Cheeks01_Flushed",
+                                                "rect": {
+                                                    "x": 1646.0,
+                                                    "y": 2993.0,
+                                                    "w": 287.0,
+                                                    "h": 115.0
+                                                },
+                                                "pivot": {
+                                                    "x": 1.434999942779541,
+                                                    "y": 0.574999988079071,
+                                                    "z": 0.0
+                                                },
+                                                "pixelsPerUnit": 100.0
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "HeadBase01",
+                                    "position": {
+                                        "x": -0.800000011920929,
+                                        "y": 11.78499984741211,
+                                        "z": 0.0
+                                    },
+                                    "rotation": {
+                                        "x": 0.0,
+                                        "y": 0.0,
+                                        "z": 0.0
+                                    },
+                                    "scale": {
+                                        "x": 1.0,
+                                        "y": 1.0,
+                                        "z": 1.0
+                                    },
+                                    "visible": true,
+                                    "color": {
+                                        "r": 1.0,
+                                        "g": 1.0,
+                                        "b": 1.0,
+                                        "a": 1.0
+                                    },
+                                    "sortingOrder": 10,
+                                    "sortingLayer": "Default",
+                                    "spriteData": {
+                                        "spriteName": "HeadBase01",
+                                        "rect": {
+                                            "x": 1960.0,
+                                            "y": 6824.0,
+                                            "w": 690.0,
+                                            "h": 697.0
+                                        },
+                                        "pivot": {
+                                            "x": 3.450000047683716,
+                                            "y": 3.484999895095825,
+                                            "z": 0.0
+                                        },
+                                        "pixelsPerUnit": 100.0
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "EffectB",
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    },
+                    "sortingOrder": 0,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "",
+                        "rect": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 0.0,
+                            "h": 0.0
+                        },
+                        "pivot": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 0.0
+                    },
+                    "children": [
+                        {
+                            "name": "EffectB_ArmL05",
+                            "position": {
+                                "x": -0.6449999809265137,
+                                "y": 5.489999771118164,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 8,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "EffectB_ArmL05",
+                                "rect": {
+                                    "x": 1324.0,
+                                    "y": 7451.0,
+                                    "w": 471.0,
+                                    "h": 652.0
+                                },
+                                "pivot": {
+                                    "x": 2.3550000190734865,
+                                    "y": 3.259999990463257,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "EffectB_Arms01",
+                            "position": {
+                                "x": -0.9449999928474426,
+                                "y": 1.75,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 0.6901960968971252
+                            },
+                            "sortingOrder": 7,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "EffectB_Arms01",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 7119.0,
+                                    "w": 503.0,
+                                    "h": 328.0
+                                },
+                                "pivot": {
+                                    "x": 2.515000104904175,
+                                    "y": 1.6399999856948853,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "EffectB_Arms02",
+                            "position": {
+                                "x": -0.8849999904632568,
+                                "y": 1.7649999856948853,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 0.6901960968971252
+                            },
+                            "sortingOrder": 6,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "EffectB_Arms02",
+                                "rect": {
+                                    "x": 2952.0,
+                                    "y": 6299.0,
+                                    "w": 557.0,
+                                    "h": 329.0
+                                },
+                                "pivot": {
+                                    "x": 2.7850000858306886,
+                                    "y": 1.6449999809265137,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        },
+                        {
+                            "name": "EffectB_Arms03",
+                            "position": {
+                                "x": -1.5099999904632569,
+                                "y": 4.284999847412109,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": false,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 0.7607843279838562
+                            },
+                            "sortingOrder": 5,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "EffectB_Arms03",
+                                "rect": {
+                                    "x": 1324.0,
+                                    "y": 6748.0,
+                                    "w": 622.0,
+                                    "h": 695.0
+                                },
+                                "pivot": {
+                                    "x": 3.109999895095825,
+                                    "y": 3.4749999046325685,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "OptionB",
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    },
+                    "sortingOrder": 0,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "",
+                        "rect": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 0.0,
+                            "h": 0.0
+                        },
+                        "pivot": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 0.0
+                    },
+                    "children": [
+                        {
+                            "name": "OptionB_Body01",
+                            "position": {
+                                "x": -0.949999988079071,
+                                "y": 3.1050000190734865,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": true,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 3,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "OptionB_Body01",
+                                "rect": {
+                                    "x": 4.0,
+                                    "y": 5620.0,
+                                    "w": 1312.0,
+                                    "h": 2341.0
+                                },
+                                "pivot": {
+                                    "x": 6.559999942779541,
+                                    "y": 11.704999923706055,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "name": "Body",
+                    "position": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "rotation": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "scale": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 1.0
+                    },
+                    "visible": true,
+                    "color": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    },
+                    "sortingOrder": 0,
+                    "sortingLayer": "Default",
+                    "spriteData": {
+                        "spriteName": "",
+                        "rect": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "w": 0.0,
+                            "h": 0.0
+                        },
+                        "pivot": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "pixelsPerUnit": 0.0
+                    },
+                    "children": [
+                        {
+                            "name": "Body01",
+                            "position": {
+                                "x": -0.28999999165534975,
+                                "y": -1.7050000429153443,
+                                "z": 0.0
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "scale": {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 1.0
+                            },
+                            "visible": true,
+                            "color": {
+                                "r": 1.0,
+                                "g": 1.0,
+                                "b": 1.0,
+                                "a": 1.0
+                            },
+                            "sortingOrder": 1,
+                            "sortingLayer": "Default",
+                            "spriteData": {
+                                "spriteName": "Body01",
+                                "rect": {
+                                    "x": 1960.0,
+                                    "y": 4.0,
+                                    "w": 984.0,
+                                    "h": 2865.0
+                                },
+                                "pivot": {
+                                    "x": 4.920000076293945,
+                                    "y": 14.324999809265137,
+                                    "z": 0.0
+                                },
+                                "pixelsPerUnit": 100.0
+                            },
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Camera",
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -10.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "visible": true,
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "sortingOrder": 0,
+            "sortingLayer": "Default",
+            "spriteData": {
+                "spriteName": "",
+                "rect": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "w": 0.0,
+                    "h": 0.0
+                },
+                "pivot": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "pixelsPerUnit": 0.0
+            },
+            "children": []
+        },
+        {
+            "name": "LayerModifier",
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "visible": true,
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            },
+            "sortingOrder": 0,
+            "sortingLayer": "Default",
+            "spriteData": {
+                "spriteName": "",
+                "rect": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "w": 0.0,
+                    "h": 0.0
+                },
+                "pivot": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "pixelsPerUnit": 0.0
+            },
+            "children": []
+        }
+    ]
+}

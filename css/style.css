@@ -1,0 +1,252 @@
+:root {
+    /* 默认 (浅色模式) 颜色变量 */
+    --color-background: #f0f2f5; /* 页面背景略微灰色 */
+    --color-surface: #ffffff;    /* 控件、卡片背景 */
+    --color-text: #333333;
+    --color-secondary-text: #666666; /* 次要文本颜色 */
+    --color-primary: #007bff; /* 主题色 (按钮) */
+    --color-primary-text: #ffffff; /* 主题色按钮上的文字颜色 */
+    --color-border: #cccccc;
+    --canvas-bg: #f0f0f0;
+    --canvas-draw-color: #000000;
+    --github-bg: #24292e;
+    --github-hover-bg: #3e444b;
+    --github-border: rgba(27, 31, 35, 0.2);
+    --shadow-light: 0 1px 3px rgba(0, 0, 0, 0.1); /* 浅色模式阴影 */
+}
+
+/* 深色模式下覆盖变量 */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-background: #1e1e1e;
+        --color-surface: #2d2d30;
+        --color-text: #cccccc;
+        --color-secondary-text: #999999;
+        --color-primary: #589bff; /* 适应深色的亮蓝色 */
+        --color-primary-text: #1e1e1e;
+        --color-border: #444444;
+        --canvas-bg: #252526;
+        --canvas-draw-color: #ffffff;
+        --github-bg: #40464f;
+        --github-hover-bg: #555b63;
+        --github-border: #6c737c;
+        --shadow-light: 0 1px 3px rgba(0, 0, 0, 0.4); /* 深色模式阴影 */
+    }
+}
+
+body {
+    font-family: sans-serif;
+    background: var(--color-background);
+    color: var(--color-text);
+    margin: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    text-align: center;
+}
+h3 {
+    font-size: 1.2em;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: var(--color-text);
+}
+
+.main-content-wrapper {
+    /* 限制内容最大宽度，例如 1200px */
+    max-width: 1200px;
+    /* 自动左右外边距实现居中 */
+    margin: 0 auto;
+    padding: 0 10px; /* 增加左右内边距，防止内容紧贴边缘 */
+}
+
+/* 2. 居中内联/内联块级元素组（选择器和按钮）*/
+.controls-bar {
+    text-align: center;
+    margin-bottom: 20px; /* 与下方内容保持间距 */
+}
+
+/* 3. 居中描述文本 */
+#description {
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 15px;
+    color: var(--color-secondary-text);
+    font-size: 0.9em;
+}
+/* --- 核心交互元素样式 (Select, Button, Input) --- */
+
+select, button, input[type="number"] {
+    padding: 8px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-size: 1em;
+    /* 增加过渡效果 */
+    transition: border-color 0.2s, background-color 0.2s, filter 0.2s;
+    /* 修正输入框和下拉框的默认边距 */
+    margin-top: 5px;
+    margin-right: 5px;
+}
+
+select:hover, input[type="number"]:hover {
+    border-color: var(--color-primary);
+}
+
+/* 按钮统一风格 */
+button {
+    cursor: pointer;
+    background-color: var(--color-primary);
+    color: var(--color-primary-text);
+    border-color: var(--color-primary);
+    /* 清除原有的 button 样式，采用新样式 */
+    margin-top: 5px;
+    margin-right: 5px;
+}
+
+button:hover {
+    filter: brightness(1.1); /* 悬停时略微提亮 */
+}
+
+.styled-button {
+    /* 基础样式与按钮保持一致 */
+    display: inline-block; /* 确保 a 标签可以设置 padding 和 margin */
+    text-decoration: none; /* 移除下划线 */
+    position: fixed;
+    z-index: 1000;
+    left: 20px;
+    top: 20px;
+
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: filter 0.2s;
+
+    /* 颜色和边框 */
+    background-color: var(--color-primary);
+    color: var(--color-primary-text);
+    border: 1px solid var(--color-primary);
+
+    /* 布局 */
+    margin-top: 5px;
+    margin-right: 5px;
+}
+
+.styled-button:hover {
+    filter: brightness(1.1); /* 悬停时略微提亮 */
+}
+
+/* --- 布局和容器 --- */
+
+#canvas {
+    background-color: var(--canvas-bg);
+    border: 1px solid var(--color-border);
+    cursor: grab;
+    display: inline-block;
+    box-shadow: var(--shadow-light); /* 添加阴影 */
+}
+
+#controls {
+    /* 控件区域背景和边框 */
+    background-color: var(--color-surface);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+
+    margin-top: 10px;
+    max-height: 70vh;
+    overflow-y: auto;
+    vertical-align: top;
+    padding-right: 15px; /* 留出滚动条空间 */
+}
+
+/* --- 图层控制 (Layer Toggle) --- */
+
+.layer-toggle {
+    margin-bottom: 8px;
+    display: flex; /* 使用 flex 布局 */
+    align-items: center; /* 垂直居中 */
+    cursor: pointer;
+    padding: 4px 0;
+    line-height: 1;
+}
+
+.layer-toggle input[type="checkbox"] {
+    margin-right: 8px;
+    /* 保持默认复选框大小 */
+}
+
+.preview {
+    display: inline-block;
+    width: 40px; /* 缩小预览图 */
+    height: 40px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-background); /* 预览图背景使用页面背景色 */
+    vertical-align: middle;
+    margin-left: auto; /* 推到最右边 */
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+.canvas-wrapper {
+    width: 600px;
+    height: 800px;
+    overflow: hidden;
+}
+
+.canvas-hint {
+    font-size: 12px;
+    color: var(--color-secondary-text); /* 使用次要文本颜色 */
+    margin-top: 6px;
+}
+
+#description {
+    margin-top: -10px;
+    margin-bottom: 15px;
+    color: var(--color-secondary-text); /* 使用次要文本颜色 */
+    font-size: 0.9em;
+}
+
+/* 分割线样式 */
+hr {
+    border: none;
+    border-top: 1px solid var(--color-border);
+    margin: 15px 0;
+}
+
+/* --- GitHub 按钮样式 --- */
+
+.github-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: var(--github-bg);
+    color: white; /* 保持白色文字，适应深色按钮背景 */
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    transition: background-color 0.3s ease;
+    border: 1px solid var(--github-border);
+    z-index: 1000;
+    position: fixed;
+    right: 20px;
+    top: 20px;
+}
+
+.github-button:hover {
+    background-color: var(--github-hover-bg);
+}
+
+.github-button i {
+    margin-right: 8px;
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/all.css"/>
+    <link rel="stylesheet" href="css/creatures_download.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>魔女立绘</title>
+</head>
+<body>
+
+<div class="header">
+    <h1>魔女立绘，来源Lounode</h1>
+    <div class="categories" id="category-filters">
+    </div>
+</div>
+<a href="index.html" target="_blank" class="styled-button">回到主页</a>
+
+<a href="https://github.com/huoyan1231/manosaba_assemble" target="_blank" class="github-button">
+    <i class="fab fa-github"></i>
+    <span>在 GitHub 上查看</span>
+</a>
+<div id="image-gallery">
+</div>
+
+<div id="image-modal" class="modal">
+    <span class="close" onclick="document.getElementById('image-modal').style.display='none'">&times;</span>
+    <div class="modal-content">
+        <img id="modal-image" src="">
+        <div class="modal-footer">
+            <a id="modal-download-btn" class="download-btn" href="" download>下载原图</a>
+        </div>
+    </div>
+</div>
+<script src="Char/creatures_image_data.js"></script>
+<script>
+
+    // 因为 Python 脚本已经生成了完整的相对路径，这里不再需要额外的路径前缀
+    const imageBasePath = './';
+    // 如果您想在前端使用绝对路径，也可以设置为 /Char/
+    // const imageBasePath = '/';
+    const gallery = document.getElementById('image-gallery');
+    const filtersContainer = document.getElementById('category-filters');
+
+    // --- 2. 从 charlist.json 动态加载分类 ---
+    async function loadCategories() {
+        try {
+            // 使用 Fetch API 读取同目录下的 charlist.json 文件
+            const response = await fetch('./Char/charlist.json');
+            if (!response.ok) {
+                throw new Error(`无法加载 charlist.json: ${response.statusText}`);
+            }
+            const categories = await response.json(); // ['Alisa', 'AnAn', ...]
+            // === START: 您的修改在这里 ===
+            // 硬编码加入项 "Yuki"
+            if (!categories.includes("Yuki")) {
+                categories.push("Yuki");
+            }
+            createCategoryFilters(categories);
+        } catch (error) {
+            console.error("加载分类数据失败:", error);
+            // 即使加载失败，也至少渲染默认的“全部”按钮
+            createCategoryFilters([]);
+        }
+    }
+
+    // --- 3. 动态生成分类按钮 ---
+    function createCategoryFilters(categories) {
+        // 遍历 JSON 中获取的分类名称，生成按钮
+        categories.forEach(category => {
+            // 现在每个分类都会被生成一个按钮
+            const button = document.createElement('button');
+            button.textContent = category;
+            button.dataset.category = category;
+            button.onclick = function() { filterImages(category, this); };
+            filtersContainer.appendChild(button);
+        });
+
+        // 默认选中第一个分类（可选，但推荐用户体验）
+        const firstButton = document.querySelector('#category-filters button');
+        if (firstButton) {
+            filterImages(firstButton.dataset.category, firstButton);
+        }
+    }
+
+    // --- 4. 筛选、渲染和预览逻辑 (与之前基本一致) ---
+
+    // 筛选逻辑
+    function filterImages(category, clickedButton) {
+        // 移除所有按钮的 active 状态
+        document.querySelectorAll('.categories button').forEach(btn => btn.classList.remove('active'));
+        // 给当前点击的按钮添加 active 状态
+        if(clickedButton) {
+            clickedButton.classList.add('active');
+        }
+
+        let filteredData = [];
+        if (category === 'all') {
+            filteredData = imageData;
+        } else {
+            // 根据 charlist.json 中的角色名（Category）进行筛选
+            filteredData = imageData.filter(item => item.category === category);
+        }
+        renderImages(filteredData);
+    }
+
+    // 渲染图片
+    function renderImages(data) {
+        gallery.innerHTML = '';
+
+        data.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'image-card';
+
+            const img = document.createElement('img');
+            img.src = imageBasePath + item.filename;
+            img.alt = item.name;
+            img.onclick = () => openModal(item);
+
+            const title = document.createElement('h4');
+            title.textContent = item.name;
+
+            const downloadLink = document.createElement('a');
+            downloadLink.className = 'download-btn';
+            downloadLink.href = imageBasePath + item.filename;
+            downloadLink.download = item.filename;
+            downloadLink.textContent = '下载';
+
+            card.appendChild(img);
+            card.appendChild(title);
+            card.appendChild(downloadLink);
+            gallery.appendChild(card);
+        });
+
+        if (data.length === 0) {
+            gallery.innerHTML = '<p style="text-align: center; grid-column: 1 / -1;">此分类下暂无图片。</p>';
+        }
+    }
+
+    // 模态框（预览）功能
+    function openModal(item) {
+        const modal = document.getElementById('image-modal');
+        const modalImage = document.getElementById('modal-image');
+        const modalDownloadBtn = document.getElementById('modal-download-btn');
+
+        modalImage.src = imageBasePath + item.filename;
+        modalDownloadBtn.href = imageBasePath + item.filename;
+        modalDownloadBtn.download = item.filename;
+        modal.style.display = 'block';
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        // ... (其他 DOM 引用和变量保持不变) ...
+        if (typeof imageData !== 'undefined' && imageData.length > 0) {
+            // 加载分类。加载完成后，新的 createCategoryFilters 会自动选中第一个分类并筛选。
+            loadCategories();
+        } else {
+            // 处理数据为空或加载失败的情况
+            gallery.innerHTML = '<p style="text-align: center;">未能加载图片数据，请检查 Char 文件夹和 creatures_image_data.js 文件。</p>';
+            loadCategories();
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+
+:root {
+    /* 浅色模式（默认） */
+    --color-background: #f0f2f5; /* 页面背景略微灰色 */
+    --color-surface: #ffffff;    /* 控件、卡片背景 */
+    --color-text: #333333;
+    --color-secondary-text: #666666; /* 次要文本颜色 */
+    --color-primary: #007bff; /* 主题色 (按钮) */
+    --color-primary-text: #ffffff; /* 主题色按钮上的文字颜色 */
+    --color-border: #cccccc;
+    --canvas-bg: #f0f0f0;
+    --canvas-draw-color: #000000;
+    --github-bg: #24292e;
+    --github-hover-bg: #3e444b;
+    --github-border: rgba(27, 31, 35, 0.2);
+    --shadow-light: 0 1px 3px rgba(0, 0, 0, 0.1); /* 浅色模式阴影 */
+    --color-success: #28a745;
+    --color-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-background: #1e1e1e;
+        --color-surface: #2d2d30;
+        --color-text: #cccccc;
+        --color-secondary-text: #999999;
+        --color-primary: #589bff; /* 适应深色的亮蓝色 */
+        --color-primary-text: #1e1e1e;
+        --color-border: #444444;
+        --canvas-bg: #252526;
+        --canvas-draw-color: #ffffff;
+        --github-bg: #40464f;
+        --github-hover-bg: #555b63;
+        --github-border: #6c737c;
+        --shadow-light: 0 1px 3px rgba(0, 0, 0, 0.4); /* 深色模式阴影 */
+        --color-success: #3abf5a;
+        --color-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    }
+}
+
+body {
+    font-family: Arial,
+    sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: var(--color-background); /* 使用变量 */
+    color: var(--color-text); /* 使用变量 */
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.github-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: var(--github-bg);
+    color: white; /* 保持白色文字，适应深色按钮背景 */
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    transition: background-color 0.3s ease;
+    border: 1px solid var(--github-border);
+    z-index: 1000;
+    position: fixed;
+    right: 20px;
+    top: 20px;
+}
+
+.github-button:hover {
+    background-color: var(--github-hover-bg);
+}
+
+.github-button i {
+    margin-right: 8px;
+}
+.styled-button {
+    /* 基础样式与按钮保持一致 */
+    display: inline-block; /* 确保 a 标签可以设置 padding 和 margin */
+    text-decoration: none; /* 移除下划线 */
+    position: fixed;
+    z-index: 1000;
+    left: 20px;
+    top: 20px;
+
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: filter 0.2s;
+
+    /* 颜色和边框 */
+    background-color: var(--color-primary);
+    color: var(--color-primary-text);
+    border: 1px solid var(--color-primary);
+
+    /* 布局 */
+    margin-top: 5px;
+    margin-right: 5px;
+}
+
+.styled-button:hover {
+    filter: brightness(1.1); /* 悬停时略微提亮 */
+}
+/* 分类筛选按钮样式 */
+.categories button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border: 1px solid var(--color-border); /* 使用变量 */
+    background-color: var(--color-surface); /* 使用变量 */
+    color: var(--color-text); /* 使用变量 */
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.categories button.active, .categories button:hover {
+    background-color: var(--color-primary); /* 使用变量 */
+    color: var(--color-surface); /* 切换颜色 */
+    border-color: var(--color-primary); /* 使用变量 */
+}
+/* 图片展示区域样式 */
+#image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+.image-card {
+    background-color: var(--color-surface); /* 使用变量 */
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: var(--color-shadow); /* 使用变量 */
+    text-align: center;
+}
+.image-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: var(--color-background);
+}
+.image-card h4 { margin: 10px 0 5px; font-size: 1em; }
+.download-btn {
+    display: inline-block;
+    background-color: var(--color-success);
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* 模态框（图片预览）样式 */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.9);
+}
+.modal-content {
+    margin: 5% auto;
+    width: 80%;
+    max-width: 900px;
+    position: relative;
+}
+.modal-content img {
+    display: block;
+    border-radius: 8px;
+
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 80vh;
+    margin: 0 auto;
+}
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.close:hover,
+.close:focus {
+    color: var(--color-border);
+    text-decoration: none;
+}
+.modal-footer {
+    text-align: center;
+    padding: 20px 0;
+}
